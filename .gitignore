@@ -1,0 +1,6 @@
+.DS_Store
+*.txt
+*.db
+*.db
+go.mod
+go.sum
